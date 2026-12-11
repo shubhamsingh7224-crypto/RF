@@ -1,10 +1,10 @@
-# RF: reproductions of FerumLab's computational-science projects
+# AI/ML: computational-science projects
 
-This repository contains independent, tested Python and C++ re-implementations of **every project published on [FerumLab](https://www.ferumlab.com/)**: 26 blog articles on numerical methods and scientific machine learning, plus 8 online simulators. The site was surveyed on 11 Dec 2026.
+This repository contains independent, tested Python and C++ re-implementations: 26 blog articles on numerical methods and scientific machine learning, plus 8 online simulators. The site was surveyed on 11 Dec 2026.
 
 Each project lives in its own folder. Every folder has a README explaining the science and the code, instructions for running and verifying it, the results of our test run, and an `outputs/` folder with plots and JSON.
 
-> **Licensing and attribution.** FerumLab's pages carry "© 2026 FerumLab. All rights reserved." and publish no licence for their code. **No FerumLab source code was copied into this repository.** Every implementation here was written independently from the *publicly described* problem statements, equations and parameters, and each README links to the article it is based on. Where a detail was not stated, we made our own choice and say so in that README. All credit for the original ideas, write-ups and the online tools belongs to FerumLab. No licence has been added for the code in this repository; the owner can choose one.
+> **Licensing and attribution.** FerumLab's pages carry "© 2026 FerumLab. All rights reserved." and publish no license for their code. **No source code was copied into this repository.** Every implementation here was written independently from the *publicly described* problem statements, equations and parameters, and each README links to the article it is based on. Where a detail was not stated, we made our own choice and say so in that README. All credit for the original ideas, write-ups and the online tools belongs to FerumLab. No licence has been added for the code in this repository; the owner can choose one.
 
 ## Quick start
 ```bash
@@ -16,7 +16,7 @@ cd blog/22-fem-gauss-points-vs-elements && python main.py   # or run any single 
 ```
 Every `main.py` ends with assertions against analytic solutions or reference values and prints `VERIFIED`. Every simulator has a `test_*.py` suite (plain Python, also runnable with `pytest`).
 
-## Project index: blog articles (in FerumLab's publication order)
+## Project index: blog articles 
 
 Status: ✅ implemented and verified · ⚠️ partially tested (GPU parts could not run here)
 
