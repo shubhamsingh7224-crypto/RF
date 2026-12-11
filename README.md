@@ -1,6 +1,6 @@
 # AI/ML: computational-science projects
 
-This repository contains independent, tested Python and C++ re-implementations: 26 blog articles on numerical methods and scientific machine learning, plus 8 online simulators. The site was surveyed on 11 Dec 2026.
+This repository contains independent, tested Python and C++ re-implementations: 26 blog articles on numerical methods and scientific machine learning, plus 8 online simulators. 
 
 Each project lives in its own folder. Every folder has a README explaining the science and the code, instructions for running and verifying it, the results of our test run, and an `outputs/` folder with plots and JSON.
 
