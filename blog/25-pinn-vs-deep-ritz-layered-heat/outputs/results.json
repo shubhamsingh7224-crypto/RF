@@ -2,23 +2,23 @@
   {
     "case": "two layers",
     "method": "PINN (no interface term)",
-    "max_err": 0.41877342655972694,
-    "rms_err": 0.24309044397898147,
-    "seconds": 6.185023069381714
+    "max_err": 0.42002257881485916,
+    "rms_err": 0.243984976118934,
+    "seconds": 294.1716570854187
   },
   {
     "case": "two layers",
     "method": "PINN + interface flux",
-    "max_err": 0.41774832845457954,
-    "rms_err": 0.24566686891159087,
-    "seconds": 5.043018102645874
+    "max_err": 0.36086504493335336,
+    "rms_err": 0.18155464075528832,
+    "seconds": 349.0399749279022
   },
   {
     "case": "two layers",
     "method": "Deep Ritz",
-    "max_err": 0.41849690465882167,
-    "rms_err": 0.24288164329524858,
-    "seconds": 1.8158633708953857
+    "max_err": 0.08936087720149655,
+    "rms_err": 0.04316614414721065,
+    "seconds": 115.93269634246826
   },
   {
     "case": "two layers",
@@ -28,23 +28,23 @@
   {
     "case": "three layers",
     "method": "PINN (no interface term)",
-    "max_err": 0.2811537357008699,
-    "rms_err": 0.14795480448416543,
-    "seconds": 4.421118497848511
+    "max_err": 0.2905969436053937,
+    "rms_err": 0.15007238500036416,
+    "seconds": 261.20155119895935
   },
   {
     "case": "three layers",
     "method": "PINN + interface flux",
-    "max_err": 0.3101283008670921,
-    "rms_err": 0.2019102017941073,
-    "seconds": 5.055068492889404
+    "max_err": 0.13922220364248095,
+    "rms_err": 0.048655025486945704,
+    "seconds": 279.93459463119507
   },
   {
     "case": "three layers",
     "method": "Deep Ritz",
-    "max_err": 0.28190363976266086,
-    "rms_err": 0.14924684497930968,
-    "seconds": 2.235224723815918
+    "max_err": 0.27592911091363975,
+    "rms_err": 0.14737694024584427,
+    "seconds": 120.28102779388428
   },
   {
     "case": "three layers",

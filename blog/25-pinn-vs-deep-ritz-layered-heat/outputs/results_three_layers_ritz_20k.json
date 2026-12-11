@@ -1,0 +1,14 @@
+[
+  {
+    "case": "three layers",
+    "method": "Deep Ritz",
+    "max_err": 0.037523930239789505,
+    "rms_err": 0.01252754816501367,
+    "seconds": 221.83376479148865
+  },
+  {
+    "case": "three layers",
+    "method": "FEM 101 nodes",
+    "max_err": 2.1094237467877974e-15
+  }
+]

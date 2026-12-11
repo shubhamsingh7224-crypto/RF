@@ -1,0 +1,11 @@
+# Tested with Python 3.13 on Linux x86-64 (2026-12-11)
+numpy>=2.0          # tested 2.5.3
+scipy>=1.12         # tested 1.18.1
+matplotlib>=3.8     # tested 3.11.2
+sympy>=1.12         # tested 1.14.0
+mpmath>=1.3
+jax[cpu]>=0.4.30    # tested 0.12.1
+torch>=2.2          # tested 2.15.0 (CPU is enough)
+numba>=0.60         # tested 0.68.1
+# optional, GPU only (untested here): cupy-cuda12x
+# C++ project 16 needs g++ with OpenMP (tested g++ 13.3)

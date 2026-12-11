@@ -105,21 +105,27 @@ def fem_reference(bounds, ks, n=101):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--epochs", type=int, default=10000)
+    ap.add_argument("--cases", nargs="+", default=list(CASES), help='subset, e.g. "three layers"')
+    ap.add_argument("--methods", nargs="+", default=["PINN (no interface term)", "PINN + interface flux", "Deep Ritz"])
+    ap.add_argument("--tag", default="", help="suffix for output files of a partial run")
     args = ap.parse_args()
+    partial = args.tag != ""
     os.makedirs(OUT, exist_ok=True)
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    fig, axes = plt.subplots(1, 2, figsize=(14, 4.8))
+    cases = {c: CASES[c] for c in args.cases}
+    fig, axes = plt.subplots(1, len(cases), figsize=(7 * len(cases), 4.8), squeeze=False)
+    axes = axes[0]
     res = []
-    for ax, (cname, (bounds, ks)) in zip(axes, CASES.items()):
+    for ax, (cname, (bounds, ks)) in zip(axes, cases.items()):
         xf, Tf = fem_reference(bounds, ks)
         fem_err = float(np.abs(Tf - exact(xf, bounds, ks)).max())
         print(f"[{cname}] FEM(101 nodes) max nodal error vs exact: {fem_err:.1e}; "
               f"exact interface temperatures: {[round(float(exact(np.array([a]), bounds, ks)[0]), 4) for a in bounds[1:-1]]}")
         xt = np.linspace(0, 1, 2001)
         ax.plot(xt, exact(xt, bounds, ks), "k", lw=3, label="exact (piecewise linear)")
-        for method in ["PINN (no interface term)", "PINN + interface flux", "Deep Ritz"]:
+        for method in args.methods:
             t0 = time.time()
             x, Tn, emax, erms = train(method, bounds, ks, args.epochs)
             res.append(dict(case=cname, method=method, max_err=emax, rms_err=erms, seconds=time.time() - t0))
@@ -129,9 +135,11 @@ def main():
             ax.axvline(a, color="gray", ls=":")
         ax.set_title(f"{cname}, k = {ks}, {args.epochs} epochs"); ax.legend(fontsize=8); ax.set_xlabel("x"); ax.set_ylabel("T")
         res.append(dict(case=cname, method="FEM 101 nodes", max_err=fem_err))
-    fig.tight_layout(); fig.savefig(os.path.join(OUT, "layered_heat.png"), dpi=120)
-    with open(os.path.join(OUT, "results.json"), "w") as f:
+    fig.tight_layout(); fig.savefig(os.path.join(OUT, f"layered_heat{args.tag}.png"), dpi=120)
+    with open(os.path.join(OUT, f"results{args.tag}.json"), "w") as f:
         json.dump(res, f, indent=2)
+    if partial:
+        return
     by = {(r["case"], r["method"]): r for r in res}
     for c in CASES:
         assert by[(c, "Deep Ritz")]["rms_err"] < by[(c, "PINN (no interface term)")]["rms_err"]

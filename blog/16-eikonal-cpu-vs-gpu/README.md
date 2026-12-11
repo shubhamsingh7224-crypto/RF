@@ -36,10 +36,10 @@ pip install cupy-cuda12x && python fim_block_cupy.py 4096
 ## Results (test run: 2-core cloud CPU, no GPU)
 | n² | FMM float (1 thread) | FMM double | block-FIM float (2 threads) | block-FIM double | mean error |
 |---|---|---|---|---|---|
-| 1024² | 0.12 s | 0.14 s | 0.22 s | 0.22 s | 1.01e-3 |
-| 2048² | 0.62 s | 0.65 s | 1.02 s | 1.09 s | 5.73e-4 |
-| 4096² | 2.73 s | 2.94 s | 6.30 s | 6.96 s | 3.21e-4 |
-| 5000² | 5.00 s | 5.74 s | 12.4 s | 14.7 s | 2.72e-4 |
+| 1024² | 0.13 s | 0.14 s | 0.21 s | 0.20 s | 1.01e-3 |
+| 2048² | 0.61 s | 0.63 s | 1.06 s | 1.16 s | 5.73e-4 |
+| 4096² | 2.95 s | 2.81 s | 5.94 s | 6.81 s | 3.21e-4 |
+| 5000² | 4.84 s | 5.46 s | 11.9 s | 13.4 s | 2.72e-4 |
 
 * **Correctness:** FMM and block-FIM give **identical** errors in double precision. Both converge at first order: the error halves when h halves. An earlier version that stopped FIM at a 1e-6 *relative* change was 10 % less accurate at 5000². The fix was to iterate to the exact fixed point.
-* **Performance:** the FMM times are close to the article's CPU numbers (1.9 s at 4096² and 2.9 s at 5000²). On 2 CPU cores the block-FIM is **slower** than serial FMM. FIM does several times more node updates, and 2 threads cannot hide that. The article's 2–3× FIM advantage comes from thousands of GPU threads and was not reproduced here because no GPU is available. The article reports 0.66 s at 4096² on an RTX 4060 Laptop GPU.
+* **Performance:** the FMM times are of the same order as the article's CPU numbers (1.9 s at 4096² and 2.9 s at 5000²) and vary by about 10 % between runs. On 2 CPU cores the block-FIM is **slower** than serial FMM. FIM does several times more node updates, and 2 threads cannot hide that. The article's 2–3× FIM advantage comes from thousands of GPU threads and was not reproduced here because no GPU is available. The article reports 0.66 s at 4096² on an RTX 4060 Laptop GPU.

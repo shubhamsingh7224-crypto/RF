@@ -1,2 +1,9 @@
 [two layers] FEM(101 nodes) max nodal error vs exact: 1.4e-14; exact interface temperatures: [0.9091]
    PINN (no interface term)   max err 0.420  RMS err 0.244  (294s)
+   PINN + interface flux      max err 0.361  RMS err 0.182  (349s)
+   Deep Ritz                  max err 0.089  RMS err 0.043  (116s)
+[three layers] FEM(101 nodes) max nodal error vs exact: 2.1e-15; exact interface temperatures: [0.9189, 0.1081]
+   PINN (no interface term)   max err 0.291  RMS err 0.150  (261s)
+   PINN + interface flux      max err 0.139  RMS err 0.049  (280s)
+   Deep Ritz                  max err 0.276  RMS err 0.147  (120s)
+VERIFIED: Deep Ritz tracks the layered solution better than the plain PINN

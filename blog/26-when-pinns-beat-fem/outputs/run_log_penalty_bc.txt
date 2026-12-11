@@ -1,0 +1,42 @@
+Part 1: Q1 FEM stiffness matrix size in 10-D (CSR, float64 values + int32 indices)
+   n= 3 Dirichlet: unknowns              1  nnz                    1  -> 28 B
+   n= 4 Dirichlet: unknowns          1,024  nnz            1,048,576  -> 12.6 MB
+   n= 5 Dirichlet: unknowns         59,049  nnz          282,475,249  -> 3.39 GB
+   n= 6 Dirichlet: unknowns      1,048,576  nnz       10,000,000,000  -> 120 GB
+   n=10 Dirichlet: unknowns  1,073,741,824  nnz   26,559,922,791,424  -> 319 TB
+   n= 5 Neumann  : unknowns      9,765,625  nnz      137,858,491,849  -> 1.65 TB
+   (the article's network: 3 x 1024 tanh = 2,111,489 parameters = 16.9 MB in float64)
+Part 2: PINN, width 128, 3000 steps, batch 256
+/home/claude/RF/blog/26-when-pinns-beat-fem/main.py:101: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  hist.append((s, float(loss)))
+   step      0 loss 9.586e+00  (0s)
+   step    150 loss 7.397e+00  (6s)
+   step    300 loss 9.816e+00  (12s)
+   step    450 loss 6.888e+00  (17s)
+   step    600 loss 2.801e+00  (23s)
+   step    750 loss 3.191e+00  (28s)
+   step    900 loss 3.224e+00  (33s)
+   step   1050 loss 2.379e+00  (40s)
+   step   1200 loss 4.250e+00  (46s)
+   step   1350 loss 4.990e+00  (51s)
+   step   1500 loss 1.493e+00  (56s)
+   step   1650 loss 1.226e+00  (63s)
+   step   1800 loss 1.884e+00  (69s)
+   step   1950 loss 2.382e+00  (76s)
+   step   2100 loss 2.632e+00  (83s)
+   step   2250 loss 1.825e+00  (90s)
+   step   2400 loss 1.424e+00  (97s)
+   step   2550 loss 1.032e+00  (102s)
+   step   2700 loss 2.367e+00  (108s)
+   step   2850 loss 1.225e+00  (115s)
+   step   2999 loss 9.319e-01  (122s)
+   parameters 34,561; training 122s; relative L2 error on 20k random points 0.895; u(centre) = 0.6884 (exact 1); max |u| on boundary samples 0.150
+Traceback (most recent call last):
+  File "/home/claude/RF/blog/26-when-pinns-beat-fem/main.py", line 169, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/RF/blog/26-when-pinns-beat-fem/main.py", line 164, in main
+    assert rel < 0.2
+           ^^^^^^^^^
+AssertionError

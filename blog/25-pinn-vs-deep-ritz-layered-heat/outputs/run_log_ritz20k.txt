@@ -1,0 +1,2 @@
+[three layers] FEM(101 nodes) max nodal error vs exact: 2.1e-15; exact interface temperatures: [0.9189, 0.1081]
+   Deep Ritz                  max err 0.038  RMS err 0.013  (222s)
