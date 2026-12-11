@@ -1,0 +1,136 @@
+[
+  {
+    "zero_heat_nodes": 11011,
+    "nonpositive_heat_nodes": 11567,
+    "min_heat": -0.009275544220739663,
+    "min_heat_log10": null,
+    "undefined_elements": 10725,
+    "cg_iterations": 16,
+    "seconds": 0.10623931884765625,
+    "mean_dist_err": 0.3738836199636903,
+    "label": "implicit, CG rtol 1e-10, consistent M, dt=0.1h^2"
+  },
+  {
+    "zero_heat_nodes": 9891,
+    "nonpositive_heat_nodes": 9891,
+    "min_heat": 0.0,
+    "min_heat_log10": null,
+    "undefined_elements": 9577,
+    "cg_iterations": 23,
+    "seconds": 0.12281084060668945,
+    "mean_dist_err": 0.1563279641664845,
+    "label": "implicit, CG rtol 1e-10, consistent M, dt=1h^2"
+  },
+  {
+    "zero_heat_nodes": 1075,
+    "nonpositive_heat_nodes": 1075,
+    "min_heat": 0.0,
+    "min_heat_log10": null,
+    "undefined_elements": 645,
+    "cg_iterations": 52,
+    "seconds": 0.07068300247192383,
+    "mean_dist_err": 0.003933198764172566,
+    "label": "implicit, CG rtol 1e-10, consistent M, dt=5h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 0,
+    "min_heat": 1.819502125464913e-15,
+    "min_heat_log10": -14.740047432753126,
+    "undefined_elements": 0,
+    "cg_iterations": 73,
+    "seconds": 0.07088541984558105,
+    "mean_dist_err": 0.003747337680453205,
+    "label": "implicit, CG rtol 1e-10, consistent M, dt=10h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 6052,
+    "min_heat": -0.009275544220314558,
+    "min_heat_log10": null,
+    "undefined_elements": 0,
+    "seconds": 0.10981011390686035,
+    "mean_dist_err": 0.37201861790292834,
+    "label": "implicit, direct LU, consistent M, dt=0.1h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 0,
+    "min_heat": 1.2762917545251554e-78,
+    "min_heat_log10": -77.89405003651072,
+    "undefined_elements": 0,
+    "seconds": 0.10311412811279297,
+    "mean_dist_err": 0.0038869394077938246,
+    "label": "implicit, direct LU, lumped M, dt=0.1h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 0,
+    "min_heat": 3.21421842092422e-36,
+    "min_heat_log10": -35.49292461426247,
+    "undefined_elements": 0,
+    "seconds": 0.10520672798156738,
+    "mean_dist_err": 0.0012804891283207465,
+    "label": "implicit, direct LU, consistent M, dt=1h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 0,
+    "min_heat": 9.09355231461176e-34,
+    "min_heat_log10": -33.04126643039038,
+    "undefined_elements": 0,
+    "seconds": 0.119781494140625,
+    "mean_dist_err": 0.001097794642764417,
+    "label": "implicit, direct LU, lumped M, dt=1h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 0,
+    "min_heat": 2.262778547378046e-161,
+    "min_heat_log10": -160.6453579473081,
+    "undefined_elements": 0,
+    "seconds": 0.0861964225769043,
+    "mean_dist_err": 0.0057352817546293365,
+    "label": "explicit x110, float64, dt=0.1h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 0,
+    "min_heat": 2.6770661077610445e-105,
+    "min_heat_log10": -104.57234090416557,
+    "undefined_elements": 0,
+    "seconds": 0.0698096752166748,
+    "mean_dist_err": 0.005219167949519352,
+    "label": "explicit x110, float64, dt=1h^2"
+  },
+  {
+    "zero_heat_nodes": 40215,
+    "nonpositive_heat_nodes": 40215,
+    "min_heat": 0.0,
+    "min_heat_log10": null,
+    "undefined_elements": 72905,
+    "seconds": 1.2005720138549805,
+    "mean_dist_err": 0.15824727817887096,
+    "label": "explicit x300, float64, dt=0.1h^2"
+  },
+  {
+    "zero_heat_nodes": 0,
+    "nonpositive_heat_nodes": 0,
+    "min_heat": 0.0,
+    "min_heat_log10": -502.87014539415236,
+    "undefined_elements": 0,
+    "seconds": 1.4444992542266846,
+    "mean_dist_err": 0.00548129807432473,
+    "label": "explicit x300, longdouble (x87 80-bit), dt=0.1h^2"
+  },
+  {
+    "zero_heat_nodes": 88587,
+    "nonpositive_heat_nodes": 88587,
+    "min_heat": 0.0,
+    "min_heat_log10": null,
+    "undefined_elements": 87909,
+    "seconds": 0.9461040496826172,
+    "mean_dist_err": 0.31211800241708365,
+    "label": "explicit x300, float32, dt=0.1h^2"
+  }
+]
