@@ -1,0 +1,102 @@
+{
+  "symmetric_N10": {
+    "analytic": {
+      "a": 0.22964021507739532,
+      "xc": 0.5,
+      "c": 3.973971429061005
+    },
+    "gradient descent, 70000 its": {
+      "length": 1.9600652959261695,
+      "potential": 8.931924539241912,
+      "loss": 9.011663568715132,
+      "max_dev_from_cosh": 0.01916564602258397
+    },
+    "converged penalty optimum (L-BFGS)": {
+      "length": 1.9600652961869687,
+      "potential": 8.931924540283406,
+      "loss": 9.011663568715132,
+      "max_dev_from_cosh": 0.01916564431637724
+    },
+    "augmented Lagrangian (exact length)": {
+      "length": 2.000000000784005,
+      "potential": 9.091031671148675,
+      "loss": 9.091031671148675,
+      "max_dev_from_cosh": 0.0032397413249274365
+    }
+  },
+  "asymmetric_N10": {
+    "analytic": {
+      "a": 0.14084798317125094,
+      "xc": 0.37381714621561857,
+      "c": 3.9942186465080356
+    },
+    "gradient descent, 70000 its": {
+      "length": 6.95953820470849,
+      "potential": 46.47894785048944,
+      "loss": 46.560805694400045,
+      "max_dev_from_cosh": 2.7166108029809086
+    },
+    "converged penalty optimum (L-BFGS)": {
+      "length": 6.959854520943013,
+      "potential": 46.403379804952216,
+      "loss": 46.483962779387966,
+      "max_dev_from_cosh": 0.015828269556776853
+    },
+    "augmented Lagrangian (exact length)": {
+      "length": 7.000000013411488,
+      "potential": 46.56414594410117,
+      "loss": 46.56414594410118,
+      "max_dev_from_cosh": 0.021915884875343572
+    }
+  },
+  "symmetric_N50": {
+    "analytic": {
+      "a": 0.22964021507739532,
+      "xc": 0.5,
+      "c": 3.973971429061005
+    },
+    "gradient descent, 70000 its": {
+      "length": 1.9571614682318959,
+      "potential": 9.005730942667622,
+      "loss": 9.097487932869965,
+      "max_dev_from_cosh": 0.24796550109731452
+    },
+    "converged penalty optimum (L-BFGS)": {
+      "length": 1.9600743221851742,
+      "potential": 8.929831348333849,
+      "loss": 9.009534335782513,
+      "max_dev_from_cosh": 0.02229088677533042
+    },
+    "augmented Lagrangian (exact length)": {
+      "length": 1.9999999992878479,
+      "potential": 9.088867103765239,
+      "loss": 9.088867103765239,
+      "max_dev_from_cosh": 0.00010889563709071126
+    }
+  },
+  "asymmetric_N50": {
+    "analytic": {
+      "a": 0.14084798317125094,
+      "xc": 0.37381714621561857,
+      "c": 3.9942186465080356
+    },
+    "gradient descent, 70000 its": {
+      "length": 6.9593322865877205,
+      "potential": 46.61328077966279,
+      "loss": 46.69597392537195,
+      "max_dev_from_cosh": 3.366904323204995
+    },
+    "converged penalty optimum (L-BFGS)": {
+      "length": 6.959858558459977,
+      "potential": 46.39990235378819,
+      "loss": 46.48046912023375,
+      "max_dev_from_cosh": 0.024324468591923498
+    },
+    "augmented Lagrangian (exact length)": {
+      "length": 7.00000001761693,
+      "potential": 46.56063635823103,
+      "loss": 46.560636358231044,
+      "max_dev_from_cosh": 0.000797605401042567
+    }
+  }
+}

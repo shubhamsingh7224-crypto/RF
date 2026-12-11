@@ -1,0 +1,19 @@
+iter      0  area 5.386714  perimeter 10.389220  loss -5.386714
+iter  20000  area 8.843951  perimeter 10.556785  loss -8.703561
+iter  40000  area 8.847125  perimeter 10.556835  loss -8.706650
+iter  60000  area 8.848705  perimeter 10.556862  loss -8.708185
+iter  80000  area 8.849521  perimeter 10.556876  loss -8.708978
+iter 100000  area 8.849947  perimeter 10.556883  loss -8.709392
+iter 120000  area 8.850176  perimeter 10.556887  loss -8.709615
+iter 140000  area 8.850303  perimeter 10.556889  loss -8.709738
+iter 160000  area 8.850376  perimeter 10.556890  loss -8.709809
+iter 180000  area 8.850419  perimeter 10.556891  loss -8.709852
+iter 200000  area 8.850447  perimeter 10.556891  loss -8.709878
+
+initial: A=5.38671, P=10.38922
+final:   A=8.85045, P=10.55689  (penalty theory predicts P=10.55689)
+regular 40-gon with the final perimeter: A=8.85050  -> ratio 0.999994
+circle with P0: A=8.58926; regular 40-gon with P0: A=8.57160
+edge-length spread 3.21e-02, radius spread 7.15e-04
+200000 SGD iterations in 38.3 s
+VERIFIED: optimum is the regular N-gon (≈ circle); perimeter drift matches penalty theory
