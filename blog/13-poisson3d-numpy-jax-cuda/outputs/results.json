@@ -1,0 +1,89 @@
+[
+  {
+    "N": 32,
+    "dofs_total": 32768,
+    "unknowns": 27000,
+    "numpy": {
+      "seconds": 0.022576076999939687,
+      "iterations": 82,
+      "max_diff_vs_first": 0.0
+    },
+    "numba": {
+      "seconds": 0.06633488900001794,
+      "iterations": 82,
+      "max_diff_vs_first": 2.3314683517128287e-15
+    },
+    "scipy": {
+      "seconds": 0.1131286249999448,
+      "iterations": 82,
+      "max_diff_vs_first": 8.881784197001252e-15
+    },
+    "jax": {
+      "seconds": 0.018134870000039882,
+      "iterations": 82,
+      "max_diff_vs_first": 2.220446049250313e-15
+    },
+    "cupy": {
+      "status": "skipped: ModuleNotFoundError: No module named 'cupy'"
+    },
+    "sine_part_max_error": 0.0008529917738927528
+  },
+  {
+    "N": 64,
+    "dofs_total": 262144,
+    "unknowns": 238328,
+    "numpy": {
+      "seconds": 0.7258443499999885,
+      "iterations": 172,
+      "max_diff_vs_first": 0.0
+    },
+    "numba": {
+      "seconds": 0.2788212509999539,
+      "iterations": 172,
+      "max_diff_vs_first": 3.9968028886505635e-15
+    },
+    "scipy": {
+      "seconds": 0.5044237100000828,
+      "iterations": 172,
+      "max_diff_vs_first": 2.7644553313166398e-14
+    },
+    "jax": {
+      "seconds": 0.12738263799997185,
+      "iterations": 172,
+      "max_diff_vs_first": 4.773959005888173e-15
+    },
+    "cupy": {
+      "status": "skipped: ModuleNotFoundError: No module named 'cupy'"
+    },
+    "sine_part_max_error": 0.00020705531221398843
+  },
+  {
+    "N": 128,
+    "dofs_total": 2097152,
+    "unknowns": 2000376,
+    "numpy": {
+      "seconds": 12.120618308000076,
+      "iterations": 353,
+      "max_diff_vs_first": 0.0
+    },
+    "numba": {
+      "seconds": 4.300352584000166,
+      "iterations": 353,
+      "max_diff_vs_first": 1.2656542480726785e-14
+    },
+    "scipy": {
+      "seconds": 12.673364074999881,
+      "iterations": 353,
+      "max_diff_vs_first": 1.2967404927621828e-13
+    },
+    "jax": {
+      "seconds": 2.9841422980000516,
+      "iterations": 353,
+      "max_diff_vs_first": 7.771561172376096e-15
+    },
+    "cupy": {
+      "status": "skipped: ModuleNotFoundError: No module named 'cupy'"
+    },
+    "sine_part_max_error": 5.0982917641717584e-05
+  }
+]

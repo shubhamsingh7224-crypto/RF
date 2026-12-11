@@ -4,3 +4,4 @@ __pycache__/
 *.out
 build/
 .ipynb_checkpoints/
+blog/15-eikonal-cpu-vs-gpu/eikonal

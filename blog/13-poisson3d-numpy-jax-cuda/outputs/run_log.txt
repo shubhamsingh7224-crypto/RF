@@ -1,0 +1,19 @@
+N=  32 numpy      0.023 s     82 CG its  max|x - x_ref| 0.0e+00
+N=  32 numba      0.066 s     82 CG its  max|x - x_ref| 2.3e-15
+N=  32 scipy      0.113 s     82 CG its  max|x - x_ref| 8.9e-15
+N=  32 jax        0.018 s     82 CG its  max|x - x_ref| 2.2e-15
+N=  32 cupy   SKIPPED (ModuleNotFoundError)
+N=  32 discretisation error for u = sin sin sin: 8.53e-04
+N=  64 numpy      0.726 s    172 CG its  max|x - x_ref| 0.0e+00
+N=  64 numba      0.279 s    172 CG its  max|x - x_ref| 4.0e-15
+N=  64 scipy      0.504 s    172 CG its  max|x - x_ref| 2.8e-14
+N=  64 jax        0.127 s    172 CG its  max|x - x_ref| 4.8e-15
+N=  64 cupy   SKIPPED (ModuleNotFoundError)
+N=  64 discretisation error for u = sin sin sin: 2.07e-04
+N= 128 numpy     12.121 s    353 CG its  max|x - x_ref| 0.0e+00
+N= 128 numba      4.300 s    353 CG its  max|x - x_ref| 1.3e-14
+N= 128 scipy     12.673 s    353 CG its  max|x - x_ref| 1.3e-13
+N= 128 jax        2.984 s    353 CG its  max|x - x_ref| 7.8e-15
+N= 128 cupy   SKIPPED (ModuleNotFoundError)
+N= 128 discretisation error for u = sin sin sin: 5.10e-05
+VERIFIED: all executed backends agree; discretisation error decreases with N
