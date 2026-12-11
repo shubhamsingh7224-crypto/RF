@@ -1,0 +1,42 @@
+[
+  {
+    "target": "sin(pi x)",
+    "segments": 10,
+    "train_mse": 0.003244220176646111,
+    "least_squares_mse": 0.003244219072329602,
+    "mse_vs_clean_function": 0.000262088640895031,
+    "least_squares_mse_vs_clean": 0.0002617319982826656
+  },
+  {
+    "target": "sin(4 pi x)",
+    "segments": 10,
+    "train_mse": 0.08959742584626222,
+    "least_squares_mse": 0.08959740837390898,
+    "mse_vs_clean_function": 0.08622404975194776,
+    "least_squares_mse_vs_clean": 0.08622133854637216
+  },
+  {
+    "target": "sin(4 pi x)",
+    "segments": 20,
+    "train_mse": 0.00636946797302369,
+    "least_squares_mse": 0.0044001120659500756,
+    "mse_vs_clean_function": 0.004469268570707816,
+    "least_squares_mse_vs_clean": 0.0025439789685245224
+  },
+  {
+    "target": "sin(4 pi x)",
+    "segments": 30,
+    "train_mse": 0.003001129290306689,
+    "least_squares_mse": 0.0027835942283538652,
+    "mse_vs_clean_function": 0.0009564526197551877,
+    "least_squares_mse_vs_clean": 0.0009542005279218544
+  },
+  {
+    "target": "sin(4 pi x)",
+    "segments": 200,
+    "train_mse": 0.0022549417130415766,
+    "least_squares_mse": 1.2290239434472033e-27,
+    "mse_vs_clean_function": 0.0004853358208496572,
+    "least_squares_mse_vs_clean": 0.004742148616187123
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "target": "sin(pi x)",
+    "segments": 5,
+    "mse_adam": 0.010994209093721246,
+    "mse_least_squares": 0.010994207917330858
+  },
+  {
+    "target": "sin(pi x)",
+    "segments": 10,
+    "mse_adam": 0.0025582621997156814,
+    "mse_least_squares": 0.0025582618990281896
+  },
+  {
+    "target": "sin(3 pi x)",
+    "segments": 10,
+    "mse_adam": 0.023076400345190824,
+    "mse_least_squares": 0.023076400345176364
+  },
+  {
+    "target": "sin(3 pi x)",
+    "segments": 20,
+    "mse_adam": 0.006816252949552516,
+    "mse_least_squares": 0.0068162361218953174
+  }
+]
