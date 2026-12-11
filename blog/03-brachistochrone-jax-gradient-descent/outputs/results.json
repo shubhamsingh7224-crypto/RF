@@ -1,0 +1,49 @@
+{
+  "T_cycloid": 1.3876567969337414,
+  "runs": [
+    {
+      "N": 11,
+      "first_frac": 0.5,
+      "lr": 0.1,
+      "iterations": 5453,
+      "grad_norm": 9.979211112743315e-08,
+      "T_discrete": 1.2519801723194794,
+      "T_polyline_exact": 1.411216338989478,
+      "max_dev_from_cycloid": 0.439255187036488
+    },
+    {
+      "N": 11,
+      "first_frac": 0.2,
+      "lr": 0.1,
+      "iterations": 3752,
+      "grad_norm": 9.97345250792493e-08,
+      "T_discrete": 1.4581542528863471,
+      "T_polyline_exact": 1.4033134902478726,
+      "max_dev_from_cycloid": 0.028444334040997665
+    },
+    {
+      "N": 51,
+      "first_frac": 0.5,
+      "lr": 0.05,
+      "iterations": 52020,
+      "grad_norm": 9.99810117784596e-08,
+      "T_discrete": 1.2852534074976627,
+      "T_polyline_exact": 1.4177233451858486,
+      "max_dev_from_cycloid": 0.6677085704190557
+    },
+    {
+      "N": 51,
+      "first_frac": 0.2,
+      "lr": 0.05,
+      "iterations": 33053,
+      "grad_norm": 9.997149396962137e-08,
+      "T_discrete": 1.4206808740629646,
+      "T_polyline_exact": 1.3927521213667273,
+      "max_dev_from_cycloid": 0.06297139796834511
+    }
+  ],
+  "T_best_polyline": {
+    "11": 1.402438518230871,
+    "51": 1.3904615812855445
+  }
+}

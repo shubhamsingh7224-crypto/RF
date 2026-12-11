@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "diag": true,
+    "K12 (neighbours along x)": true,
+    "K34": true,
+    "K13 (opposite corners)": true,
+    "K14 (neighbours along y)": true,
+    "K23": true,
+    "symmetric": true,
+    "rows sum to zero (constant field has no flux)": true
+  },
+  "max_err_vs_gauss": 3.552713678800501e-15,
+  "eigs_unit_square": [
+    2.0383000842727483e-16,
+    0.6666666666666663,
+    0.9999999999999999,
+    1.0000000000000002
+  ],
+  "K_latex": "\\left[\\begin{matrix}\\frac{k \\left(a^{2} + b^{2}\\right)}{3 a b} & \\frac{a k}{6 b} - \\frac{b k}{3 a} & \\frac{k \\left(- a^{2} - b^{2}\\right)}{6 a b} & - \\frac{a k}{3 b} + \\frac{b k}{6 a}\\\\\\frac{a k}{6 b} - \\frac{b k}{3 a} & \\frac{k \\left(a^{2} + b^{2}\\right)}{3 a b} & - \\frac{a k}{3 b} + \\frac{b k}{6 a} & \\frac{k \\left(- a^{2} - b^{2}\\right)}{6 a b}\\\\\\frac{k \\left(- a^{2} - b^{2}\\right)}{6 a b} & - \\frac{a k}{3 b} + \\frac{b k}{6 a} & \\frac{k \\left(a^{2} + b^{2}\\right)}{3 a b} & \\frac{a k}{6 b} - \\frac{b k}{3 a}\\\\- \\frac{a k}{3 b} + \\frac{b k}{6 a} & \\frac{k \\left(- a^{2} - b^{2}\\right)}{6 a b} & \\frac{a k}{6 b} - \\frac{b k}{3 a} & \\frac{k \\left(a^{2} + b^{2}\\right)}{3 a b}\\end{matrix}\\right]"
+}
