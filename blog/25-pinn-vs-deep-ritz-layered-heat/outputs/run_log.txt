@@ -1,0 +1,2 @@
+[two layers] FEM(101 nodes) max nodal error vs exact: 1.4e-14; exact interface temperatures: [0.9091]
+   PINN (no interface term)   max err 0.420  RMS err 0.244  (294s)
